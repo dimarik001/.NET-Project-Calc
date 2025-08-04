@@ -1,0 +1,6 @@
+id,name,price,category,description,inStock
+PROD006,Laptop Stand,45.99,Accessories,Adjustable aluminum laptop stand,true
+PROD007,Wireless Mouse,29.99,Electronics,Ergonomic wireless mouse with USB receiver,true
+PROD008,Water Bottle,19.99,Sports,Insulated stainless steel water bottle,false
+PROD009,Desk Lamp,59.99,Home,LED desk lamp with adjustable brightness,true
+PROD010,Book - Programming Guide,39.99,Books,Comprehensive guide to modern programming,true

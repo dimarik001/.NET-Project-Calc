@@ -1,0 +1,44 @@
+{
+  "products": [
+    {
+      "id": "PROD001",
+      "name": "Wireless Bluetooth Headphones",
+      "price": 79.99,
+      "category": "Electronics",
+      "description": "High-quality wireless headphones with noise cancellation",
+      "inStock": true
+    },
+    {
+      "id": "PROD002",
+      "name": "Gaming Mechanical Keyboard",
+      "price": 129.99,
+      "category": "Electronics",
+      "description": "RGB backlit mechanical keyboard for gaming",
+      "inStock": false
+    },
+    {
+      "id": "PROD003",
+      "name": "Coffee Maker",
+      "price": 89.99,
+      "category": "Appliances",
+      "description": "12-cup programmable coffee maker with thermal carafe",
+      "inStock": true
+    },
+    {
+      "id": "PROD004",
+      "name": "Running Shoes",
+      "price": 119.99,
+      "category": "Sports",
+      "description": "Lightweight running shoes with cushioned sole",
+      "inStock": true
+    },
+    {
+      "id": "PROD005",
+      "name": "Smartphone Case",
+      "price": 24.99,
+      "category": "Accessories",
+      "description": "Protective case for smartphones with kickstand",
+      "inStock": false
+    }
+  ]
+}

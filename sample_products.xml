@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<products>
+    <product>
+        <id>PROD011</id>
+        <name>Tablet</name>
+        <price>299.99</price>
+        <category>Electronics</category>
+        <description>10-inch Android tablet with 64GB storage</description>
+        <inStock>true</inStock>
+    </product>
+    <product>
+        <id>PROD012</id>
+        <name>Yoga Mat</name>
+        <price>34.99</price>
+        <category>Sports</category>
+        <description>Non-slip yoga mat with carrying strap</description>
+        <inStock>true</inStock>
+    </product>
+    <product>
+        <id>PROD013</id>
+        <name>Blender</name>
+        <price>149.99</price>
+        <category>Appliances</category>
+        <description>High-speed blender with multiple settings</description>
+        <inStock>false</inStock>
+    </product>
+</products>
