@@ -1,0 +1,3 @@
+id,name,price,category,description,inStock
+"PROD001","Wireless Bluetooth Headphones",79.99,"Electronics","High-quality wireless headphones with noise cancellation",true
+"PROD003","Coffee Maker",89.99,"Appliances","12-cup programmable coffee maker with thermal carafe",true
